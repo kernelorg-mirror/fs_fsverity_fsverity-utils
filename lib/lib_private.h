@@ -52,6 +52,10 @@ void libfsverity_hash_full(struct hash_ctx *ctx, const void *data, size_t size,
 			   u8 *digest);
 void libfsverity_free_hash_ctx(struct hash_ctx *ctx);
 
+/* strerror.c */
+
+int libfsverity_strerror(int errnum, char *buf, size_t buflen);
+
 /* utils.c */
 
 void *libfsverity_zalloc(size_t size);
